@@ -341,7 +341,7 @@ AI 不应该替代创作者。
 
 AI 应该成为创作者的专业助手。
 
-License
+## 许可
 
-This project is currently for UI/UX demo and personal showcase purposes.
+本项目的原创代码和文档采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。第 2 条列明了 Anthropic 等被排除的主体。第三方依赖和素材保留各自的许可。
 
